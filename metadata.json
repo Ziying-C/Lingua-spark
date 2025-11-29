@@ -1,0 +1,7 @@
+﻿{
+  "name": "LinguaSpark (灵语)",
+  "description": "An all-in-one language learning companion powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
